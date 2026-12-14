@@ -1,0 +1,32 @@
+{
+  "name": "minecraft-afk-bot",
+  "version": "1.0.0",
+  "description": "بوت ماين كرافت يبقى متصل بالسيرفر 24/7 - يحاكي حركة اللاعب وله بينغ متغير وإعادة اتصال تلقائية",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "start:pm2": "pm2 start ecosystem.config.js",
+    "stop:pm2": "pm2 stop minecraft-afk-bot",
+    "restart:pm2": "pm2 restart minecraft-afk-bot",
+    "logs:pm2": "pm2 logs minecraft-afk-bot",
+    "save:pm2": "pm2 save && pm2 startup"
+  },
+  "keywords": [
+    "minecraft",
+    "bot",
+    "mineflayer",
+    "afk",
+    "24/7",
+    "auto-reconnect",
+    "paper"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "mineflayer": "^4.20.1",
+    "mineflayer-pathfinder": "^2.4.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
